@@ -32,6 +32,45 @@
     .contact{background:linear-gradient(120deg,#211a10,#111113);border:1px solid #6b542b;border-radius:16px;padding:34px}
     .contact p{color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;color:#8f8a80;font-size:13px}
     @media(max-width:760px){.links{display:none}.grid,.steps{grid-template-columns:1fr}.hero{padding:70px 0}.contact{padding:24px}}
+ 
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sample {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  text-align: center;
+  min-width: 0;
+}
+
+.sample img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+.sample h3 {
+  color: #d6ad55;
+  margin: 12px 0 5px;
+}
+
+.sample small {
+  display: block;
+  color: #d5d0c5;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
   </style>
 </head>
 <body>
