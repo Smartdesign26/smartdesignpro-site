@@ -118,6 +118,56 @@
 .whatsapp-btn:hover {
   background: #128C7E;
 }
+/* NOS TARIFS */
+.tarifs {
+  background: #101012;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.tarifs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tarif-card {
+  background: #1c1c20;
+  border: 1px solid #80652f;
+  border-radius: 12px;
+  padding: 25px 15px;
+}
+
+.tarif-card h3 {
+  color: white;
+  font-size: 18px;
+}
+
+.tarif-card .prix {
+  color: #d6ad55;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.tarif-card p:last-child {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.tarif-note {
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+  .tarifs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 
 <body>
